@@ -1,0 +1,16 @@
+from pathlib import Path
+p=Path('make.py');s=p.read_text()
+a=s.index("swap(' box(\\'Kalk")
+b=s.index("sub('def horse",a)
+s=s[:a]+'''swap("def window(","def old_window(")
+swap("def face(x,y,w,d,k):",Path("glazing.py").read_text()+"\\ndef face(x,y,w,d,k):")
+swap(" group(name);local(x,y);box(wall,0,0,h/2,w,d,h)"," global facade\\n group(name);local(x,y);box(wall,0,0,h/2,w-.86,d-.86,h)")
+swap("  l=face(x,y,w,d,k);N=","  facade=[];l=face(x,y,w,d,k);N=")
+swap("  for i in range(N+1):","  finish_wall(l,h,wall)\\n  for i in range(N+1):")
+swap("box('Kalk',0,0,7.18,13.8,.54,14.36)","box('Kalk',0,.242,7.18,13.8,.062,14.36)")
+swap("local(-14,-57.5)","local(-14,-57.5);facade=[]")
+swap("for k in range(N):window((k-(N-1)/2)*3.02","if j==3:finish_wall(13.8,14.36,'Kalk')\\n for k in range(N):window((k-(N-1)/2)*3.02")
+swap("local(-15,34.5)","local(-15,34.5);facade=[]")
+swap("for x in [-10.47,-3.5","finish_wall(22,19.8,'Ocker')\\nfor x in [-10.47,-3.5")
+''' +s[b:]
+p.write_text(s)

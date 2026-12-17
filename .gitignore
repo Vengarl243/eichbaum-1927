@@ -1,0 +1,20 @@
+# Allowlist: only scripts, the web version and docs go to GitHub.
+# Blender files, GLBs, renders, downloaded textures/models and reference photos stay local:
+# they are large, and the reference photos are third-party material.
+*
+!*/
+!.gitignore
+!README.md
+!docs/**
+!tools/**
+!**/*.py
+!**/*.mjs
+!**/*.cjs
+!**/*.sh
+!Figuren/view.js
+!Figuren/view.html
+!Figuren/webapp/*.js
+!Figuren/webapp/*.html
+!**/package.json
+**/node_modules/
+**/data/

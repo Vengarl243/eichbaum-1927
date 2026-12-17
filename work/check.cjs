@@ -1,0 +1,2 @@
+const b=require('fs').readFileSync('../Eichbaum_1927.glb');const g=JSON.parse(b.subarray(20,20+b.readUInt32LE(12))); console.log(g.materials.find(m=>m.name=='Klinker'))
+require('gltf-validator').validateBytes(new Uint8Array(b),{maxIssues:0}).then(r=>{let c={};for(const m of r.issues.messages)c[m.code]=(c[m.code]||0)+1;console.log(r.issues.numErrors,r.issues.numWarnings,c,r.info?.totalTriangleCount);require('fs').writeFileSync('report.json',JSON.stringify(r))})
